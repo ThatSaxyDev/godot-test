@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://bydgq1bvyaibu"]
 
-[ext_resource type="Texture2D" uid="uid://dh7wu23k51yrk" path="res://playerGrey_up1.png" id="1_hqtel"]
 [ext_resource type="Script" uid="uid://bitxq1qy1gl1t" path="res://player.gd" id="1_sweqy"]
-[ext_resource type="Texture2D" uid="uid://crtaccx4pevq0" path="res://playerGrey_up2.png" id="2_sweqy"]
-[ext_resource type="Texture2D" uid="uid://btmwt0tnxmskm" path="res://playerGrey_walk1.png" id="3_2hs0m"]
-[ext_resource type="Texture2D" uid="uid://va3l5xioupus" path="res://playerGrey_walk2.png" id="4_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://73uplsmbq4aq" path="res://art/playerGrey_up1.png" id="2_sweqy"]
+[ext_resource type="Texture2D" uid="uid://tniuvb0g8yvv" path="res://art/playerGrey_up2.png" id="3_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://dwr2ia4n6wusn" path="res://art/playerGrey_walk1.png" id="4_sweqy"]
+[ext_resource type="Texture2D" uid="uid://dal6vqavjncm8" path="res://art/playerGrey_walk2.png" id="5_2hs0m"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0g5u7"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_hqtel")
+"texture": ExtResource("2_sweqy")
 }, {
 "duration": 1.0,
-"texture": ExtResource("2_sweqy")
+"texture": ExtResource("3_1jxqw")
 }],
 "loop": 1,
 "name": &"up",
@@ -21,10 +21,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_2hs0m")
+"texture": ExtResource("4_sweqy")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_1jxqw")
+"texture": ExtResource("5_2hs0m")
 }],
 "loop": 1,
 "name": &"walk",
