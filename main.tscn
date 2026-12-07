@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bp8pooq3pfo2x" path="res://hud.tscn" id="4_1bvp3"]
 [ext_resource type="AudioStream" uid="uid://cpfptg7kikvpp" path="res://art/House In a Forest Loop.ogg" id="5_7mycd"]
 [ext_resource type="AudioStream" uid="uid://coefn6jyy6q6o" path="res://art/gameover.wav" id="6_272bh"]
+[ext_resource type="AudioStream" uid="uid://dmau388go53o0" path="res://art/picked.mp3" id="8_5vw27"]
 
 [sub_resource type="Curve2D" id="Curve2D_7mycd"]
 _data = {
@@ -61,6 +62,9 @@ one_shot = true
 
 [node name="OrbTimer" type="Timer" parent="." unique_id=316429250]
 wait_time = 6.0
+
+[node name="PickUpSound" type="AudioStreamPlayer" parent="." unique_id=289708367]
+stream = ExtResource("8_5vw27")
 
 [connection signal="hit" from="Player" to="." method="game_over"]
 [connection signal="timeout" from="ScoreTimer" to="." method="_on_score_timer_timeout"]

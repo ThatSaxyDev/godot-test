@@ -52,6 +52,8 @@ func _on_score_timer_timeout() -> void:
 
 func _on_mob_timer_timeout():
 	var mob = mob_scene.instantiate()
+	mob.linear_damp_mode = RigidBody2D.DAMP_MODE_REPLACE
+	mob.linear_damp = 0.0
 
 	var mob_spawn_location = $MobPath/MobSpawnLocation
 	mob_spawn_location.progress_ratio = randf()
@@ -92,6 +94,7 @@ func _on_orb_collected() -> void:
 	active_orb = null
 	slow_stacks = min(slow_stacks + 1, 3)
 	_set_slow_multiplier(SLOW_MULTIPLIERS[slow_stacks])
+	$PickUpSound.play()
 	$SlowTimer.start()
 	$HUD.show_slow(slow_stacks)
 
