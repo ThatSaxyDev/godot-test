@@ -28,3 +28,10 @@ func _on_start_button_pressed():
 
 func _on_message_timer_timeout():
 	$Message.hide()
+
+func show_slow(stacks: int):
+	$OrbSlowLabel.text = "SLOW x%d" % stacks
+	$OrbSlowLabel.show()
+	
+func hide_slow():
+	$OrbSlowLabel.hide()

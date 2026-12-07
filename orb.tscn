@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bjsol71n7qf7a"]
+
+[ext_resource type="Texture2D" uid="uid://dqf8tb6vrqe73" path="res://art/orb.png" id="1_ogqpy"]
+[ext_resource type="Script" uid="uid://elt7ku3fmjvl" path="res://orb.gd" id="1_xdlj8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0g5u7"]
+radius = 24.0
+
+[node name="Orb" type="Area2D" unique_id=1918811337]
+script = ExtResource("1_xdlj8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1593021860]
+scale = Vector2(0.01, 0.01)
+texture = ExtResource("1_ogqpy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=620588365]
+shape = SubResource("CircleShape2D_0g5u7")
+debug_color = Color(0.81845194, 0.34070757, 0.571571, 0.41960785)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

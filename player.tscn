@@ -42,7 +42,7 @@ metadata/_edit_group_ = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1165810675]
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_0g5u7")
-animation = &"walk"
+animation = &"up"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=468205036]
 shape = SubResource("CapsuleShape2D_0g5u7")
